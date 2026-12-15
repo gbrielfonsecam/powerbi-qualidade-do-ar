@@ -108,7 +108,7 @@ Os valores exibidos no dashboard estão resumidos nos arquivos:
 
 <div align="center">
 
-⭐ Projeto de **Gabriel Fonseca Mangueira** — analista de dados júnior em formação
+⭐ Projeto de **Gabriel Mangueira** — analista de dados júnior em formação
 
 Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/gabrielfonsecam/) 🤝
 
