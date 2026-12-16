@@ -2,6 +2,8 @@
 
 # 🌫️ Qualidade do Ar — Dashboard em Power BI
 
+![Dashboard Qualidade do Ar](dashboard-qualidade-do-ar.png)
+
 **Análise dos poluentes PM2.5, NO2 e CO por região e ao longo do tempo (2019–2022)**
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
